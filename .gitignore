@@ -1,0 +1,7 @@
+.terraform/
+*.tfstate
+*.tfstate.*
+# Commit .terraform.lock.hcl for reproducible provider versions
+tfplan
+*.tfvars
+!terraform.tfvars.example
